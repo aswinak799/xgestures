@@ -26,7 +26,7 @@ hardware) but miss the smooth gestures from Wayland.
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/yourname/xgestures/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/aswinak799/xgestures/main/install.sh | bash
 ```
 
 Then **log out and log back in** once (for touchpad permissions).
